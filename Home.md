@@ -1,5 +1,5 @@
 Welcome to the Tea-bug-testnet wiki!
-# https://tea.xyz/what-is-this-file
+# https://tea.xyz/Tea-bug-testnet
 ---
 version: 1.0.0
 codeOwners:
